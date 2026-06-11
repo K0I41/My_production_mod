@@ -1,0 +1,14 @@
+{
+  "category.visualcopy": "Visual Terrain Clipboard",
+  "item.visualcopy.terrain_wand": "Terrain Wand",
+  "key.visualcopy.first_corner": "Set first selection corner",
+  "key.visualcopy.second_corner": "Set second selection corner",
+  "key.visualcopy.copy": "Copy selection",
+  "key.visualcopy.paste": "Paste clipboard",
+  "key.visualcopy.undo": "Undo last paste",
+  "key.visualcopy.rotate": "Rotate paste preview",
+  "key.visualcopy.toggle_air": "Toggle paste air",
+  "key.visualcopy.toggle_preview": "Toggle paste preview",
+  "key.visualcopy.clear": "Clear tool state",
+  "key.visualcopy.style_assist": "Open build style assist"
+}

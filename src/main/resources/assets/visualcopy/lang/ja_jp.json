@@ -1,0 +1,14 @@
+{
+  "category.visualcopy": "地形ビジュアルコピー",
+  "item.visualcopy.terrain_wand": "地形ワンド",
+  "key.visualcopy.first_corner": "選択範囲の1点目を設定",
+  "key.visualcopy.second_corner": "選択範囲の2点目を設定",
+  "key.visualcopy.copy": "選択範囲をコピー",
+  "key.visualcopy.paste": "クリップボードを貼り付け",
+  "key.visualcopy.undo": "最後の貼り付けを元に戻す",
+  "key.visualcopy.rotate": "貼り付けプレビューを回転",
+  "key.visualcopy.toggle_air": "空気の貼り付けを切り替え",
+  "key.visualcopy.toggle_preview": "貼り付けプレビューを切り替え",
+  "key.visualcopy.clear": "ツール情報をクリア",
+  "key.visualcopy.style_assist": "建築スタイル補完を開く"
+}
